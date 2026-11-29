@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28 08:19",
-  "updated_date": "2026-11-28",
-  "generated_ts": 1795853972682,
+  "updated_at": "2026-11-29 07:53",
+  "updated_date": "2026-11-29",
+  "generated_ts": 1795938788645,
   "source_count": 3,
   "errors": [],
   "error_count": 0,
@@ -11,7 +11,7 @@
       "name": "OpenAlex",
       "enabled": true,
       "status": "ok",
-      "fetched": 620,
+      "fetched": 621,
       "errors": 0
     },
     {
@@ -40,9 +40,9 @@
     }
   ],
   "stats": {
-    "started": "2026-11-28T08:15:23",
-    "finished": "2026-11-28T08:19:28",
-    "elapsed_sec": 245.2,
+    "started": "2026-11-29T07:48:36",
+    "finished": "2026-11-29T07:53:05",
+    "elapsed_sec": 269.2,
     "topics": 18,
     "source_status": [
       {
@@ -50,7 +50,7 @@
         "name": "OpenAlex",
         "enabled": true,
         "status": "ok",
-        "fetched": 620,
+        "fetched": 621,
         "errors": 0
       },
       {
@@ -81,18 +81,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 4906,
+      "looked_up": 4712,
       "title_looked_up": 300,
-      "title_hits": 21,
-      "sources_fetched": 72,
-      "cached": 25930,
+      "title_hits": 8,
+      "sources_fetched": 79,
+      "cached": 26327,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1435.538382257,
-      "updated_at": "2026-11-28 08:19",
-      "with_citations": 25930,
-      "with_tier": 25809,
-      "total": 26565
+      "budget_sec": 1435.425512393,
+      "updated_at": "2026-11-29 07:53",
+      "with_citations": 26327,
+      "with_tier": 26204,
+      "total": 26876
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -100,13 +100,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 351,
-  "oa": 224,
+  "new_today": 311,
+  "oa": 227,
   "metrics": {
     "total": 2000,
-    "with_citations": 1431,
-    "with_tier": 1420,
-    "updated_at": "2026-11-28",
+    "with_citations": 1518,
+    "with_tier": 1506,
+    "updated_at": "2026-11-29",
     "source": "OpenAlex"
   }
 }
