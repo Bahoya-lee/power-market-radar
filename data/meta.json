@@ -1,29 +1,34 @@
 {
-  "updated_at": "2026-11-30 08:53",
-  "updated_date": "2026-11-30",
-  "generated_ts": 1796028826570,
+  "updated_at": "2026-12-01 16:27",
+  "updated_date": "2026-12-01",
+  "generated_ts": 1796142477985,
   "source_count": 3,
   "errors": [
     {
-      "topic": "carbon",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electricity%20and%20carbon%20market%20coupling&filter=from-pub-date%3A2025-06-08%2Cuntil- —— HTTP Error 429: Too Many Requests"
+      "topic": "demand_response",
+      "source": "openalex",
+      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22demand%20response%20electricity%20market%22%7C%22demand%20side%20manage —— HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "bidding",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=bidding%20strategy%20electricity%20market&filter=from-pub-date%3A2025-06-08%2Cuntil-pub-d —— HTTP Error 429: Too Many Requests"
+      "topic": "carbon",
+      "source": "openalex",
+      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22carbon%20emission%20trading%20electricity%20market%22%7C%22electricity% —— HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "ev",
+      "source": "openalex",
+      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22electric%20vehicle%20charging%20electricity%20market%22%7C%22electric%2 —— HTTP Error 429: Too Many Requests"
     }
   ],
-  "error_count": 2,
+  "error_count": 3,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
-      "status": "ok",
-      "fetched": 621,
-      "errors": 0
+      "status": "failed",
+      "fetched": 582,
+      "errors": 3
     },
     {
       "id": "arxiv",
@@ -37,9 +42,9 @@
       "id": "crossref",
       "name": "Crossref",
       "enabled": true,
-      "status": "failed",
-      "fetched": 800,
-      "errors": 2
+      "status": "ok",
+      "fetched": 900,
+      "errors": 0
     },
     {
       "id": "semanticscholar",
@@ -51,18 +56,18 @@
     }
   ],
   "stats": {
-    "started": "2026-11-30T08:49:41",
-    "finished": "2026-11-30T08:53:42",
-    "elapsed_sec": 241.2,
+    "started": "2026-12-01T16:24:15",
+    "finished": "2026-12-01T16:27:53",
+    "elapsed_sec": 218.5,
     "topics": 18,
     "source_status": [
       {
         "id": "openalex",
         "name": "OpenAlex",
         "enabled": true,
-        "status": "ok",
-        "fetched": 621,
-        "errors": 0
+        "status": "failed",
+        "fetched": 582,
+        "errors": 3
       },
       {
         "id": "arxiv",
@@ -76,9 +81,9 @@
         "id": "crossref",
         "name": "Crossref",
         "enabled": true,
-        "status": "failed",
-        "fetched": 800,
-        "errors": 2
+        "status": "ok",
+        "fetched": 900,
+        "errors": 0
       },
       {
         "id": "semanticscholar",
@@ -92,18 +97,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 4573,
-      "title_looked_up": 300,
-      "title_hits": 14,
-      "sources_fetched": 131,
-      "cached": 26890,
+      "looked_up": 3150,
+      "title_looked_up": 101,
+      "title_hits": 5,
+      "sources_fetched": 204,
+      "cached": 27551,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1431.026038622,
-      "updated_at": "2026-11-30 08:53",
-      "with_citations": 26890,
-      "with_tier": 26775,
-      "total": 27267
+      "budget_sec": 1416.462993608,
+      "updated_at": "2026-12-01 16:27",
+      "with_citations": 27551,
+      "with_tier": 27434,
+      "total": 27636
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -111,13 +116,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 391,
-  "oa": 222,
+  "new_today": 369,
+  "oa": 223,
   "metrics": {
     "total": 2000,
-    "with_citations": 1690,
-    "with_tier": 1677,
-    "updated_at": "2026-11-30",
+    "with_citations": 1981,
+    "with_tier": 1972,
+    "updated_at": "2026-12-01",
     "source": "OpenAlex"
   }
 }
