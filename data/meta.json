@@ -1,34 +1,18 @@
 {
-  "updated_at": "2026-12-01 16:27",
-  "updated_date": "2026-12-01",
-  "generated_ts": 1796142477985,
+  "updated_at": "2026-12-02 21:54",
+  "updated_date": "2026-12-02",
+  "generated_ts": 1796248461927,
   "source_count": 3,
-  "errors": [
-    {
-      "topic": "demand_response",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22demand%20response%20electricity%20market%22%7C%22demand%20side%20manage —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "carbon",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22carbon%20emission%20trading%20electricity%20market%22%7C%22electricity% —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "ev",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22electric%20vehicle%20charging%20electricity%20market%22%7C%22electric%2 —— HTTP Error 429: Too Many Requests"
-    }
-  ],
-  "error_count": 3,
+  "errors": [],
+  "error_count": 0,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
-      "status": "failed",
-      "fetched": 582,
-      "errors": 3
+      "status": "ok",
+      "fetched": 625,
+      "errors": 0
     },
     {
       "id": "arxiv",
@@ -56,18 +40,18 @@
     }
   ],
   "stats": {
-    "started": "2026-12-01T16:24:15",
-    "finished": "2026-12-01T16:27:53",
-    "elapsed_sec": 218.5,
+    "started": "2026-12-02T21:50:48",
+    "finished": "2026-12-02T21:54:17",
+    "elapsed_sec": 209.2,
     "topics": 18,
     "source_status": [
       {
         "id": "openalex",
         "name": "OpenAlex",
         "enabled": true,
-        "status": "failed",
-        "fetched": 582,
-        "errors": 3
+        "status": "ok",
+        "fetched": 625,
+        "errors": 0
       },
       {
         "id": "arxiv",
@@ -97,18 +81,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 3150,
-      "title_looked_up": 101,
-      "title_hits": 5,
-      "sources_fetched": 204,
-      "cached": 27551,
+      "looked_up": 3722,
+      "title_looked_up": 300,
+      "title_hits": 45,
+      "sources_fetched": 16,
+      "cached": 27622,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1416.462993608,
-      "updated_at": "2026-12-01 16:27",
-      "with_citations": 27551,
-      "with_tier": 27434,
-      "total": 27636
+      "budget_sec": 1435.576190799,
+      "updated_at": "2026-12-02 21:54",
+      "with_citations": 27622,
+      "with_tier": 27504,
+      "total": 28042
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -116,13 +100,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 369,
-  "oa": 223,
+  "new_today": 406,
+  "oa": 225,
   "metrics": {
     "total": 2000,
-    "with_citations": 1981,
-    "with_tier": 1972,
-    "updated_at": "2026-12-01",
+    "with_citations": 1646,
+    "with_tier": 1640,
+    "updated_at": "2026-12-02",
     "source": "OpenAlex"
   }
 }
