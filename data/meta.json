@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02 21:54",
-  "updated_date": "2026-12-02",
-  "generated_ts": 1796248461927,
+  "updated_at": "2026-12-04 01:26",
+  "updated_date": "2026-12-04",
+  "generated_ts": 1796347565025,
   "source_count": 3,
   "errors": [],
   "error_count": 0,
@@ -40,9 +40,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-02T21:50:48",
-    "finished": "2026-12-02T21:54:17",
-    "elapsed_sec": 209.2,
+    "started": "2026-12-04T01:19:12",
+    "finished": "2026-12-04T01:25:59",
+    "elapsed_sec": 407.6,
     "topics": 18,
     "source_status": [
       {
@@ -81,18 +81,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 3722,
+      "looked_up": 9151,
       "title_looked_up": 300,
-      "title_hits": 45,
-      "sources_fetched": 16,
-      "cached": 27622,
+      "title_hits": 42,
+      "sources_fetched": 100,
+      "cached": 28027,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1435.576190799,
-      "updated_at": "2026-12-02 21:54",
-      "with_citations": 27622,
-      "with_tier": 27504,
-      "total": 28042
+      "budget_sec": 1430.19838855,
+      "updated_at": "2026-12-04 01:25",
+      "with_citations": 28027,
+      "with_tier": 27790,
+      "total": 28384
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -100,13 +100,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 406,
-  "oa": 225,
+  "new_today": 342,
+  "oa": 231,
   "metrics": {
     "total": 2000,
-    "with_citations": 1646,
-    "with_tier": 1640,
-    "updated_at": "2026-12-02",
+    "with_citations": 1710,
+    "with_tier": 1584,
+    "updated_at": "2026-12-04",
     "source": "OpenAlex"
   }
 }
