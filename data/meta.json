@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04 01:26",
-  "updated_date": "2026-12-04",
-  "generated_ts": 1796347565025,
+  "updated_at": "2026-12-05 08:17",
+  "updated_date": "2026-12-05",
+  "generated_ts": 1796458621660,
   "source_count": 3,
   "errors": [],
   "error_count": 0,
@@ -19,7 +19,7 @@
       "name": "arXiv",
       "enabled": true,
       "status": "ok",
-      "fetched": 184,
+      "fetched": 185,
       "errors": 0
     },
     {
@@ -40,9 +40,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-04T01:19:12",
-    "finished": "2026-12-04T01:25:59",
-    "elapsed_sec": 407.6,
+    "started": "2026-12-05T08:12:10",
+    "finished": "2026-12-05T08:16:57",
+    "elapsed_sec": 286.5,
     "topics": 18,
     "source_status": [
       {
@@ -58,7 +58,7 @@
         "name": "arXiv",
         "enabled": true,
         "status": "ok",
-        "fetched": 184,
+        "fetched": 185,
         "errors": 0
       },
       {
@@ -81,18 +81,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 9151,
+      "looked_up": 5028,
       "title_looked_up": 300,
-      "title_hits": 42,
-      "sources_fetched": 100,
-      "cached": 28027,
+      "title_hits": 21,
+      "sources_fetched": 179,
+      "cached": 28345,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1430.19838855,
-      "updated_at": "2026-12-04 01:25",
-      "with_citations": 28027,
-      "with_tier": 27790,
-      "total": 28384
+      "budget_sec": 1416.632290889,
+      "updated_at": "2026-12-05 08:16",
+      "with_citations": 28345,
+      "with_tier": 28229,
+      "total": 28770
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -100,13 +100,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 342,
-  "oa": 231,
+  "new_today": 386,
+  "oa": 229,
   "metrics": {
     "total": 2000,
-    "with_citations": 1710,
-    "with_tier": 1584,
-    "updated_at": "2026-12-04",
+    "with_citations": 1642,
+    "with_tier": 1639,
+    "updated_at": "2026-12-05",
     "source": "OpenAlex"
   }
 }
