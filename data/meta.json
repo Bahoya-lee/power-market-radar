@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-05 08:17",
-  "updated_date": "2026-12-05",
-  "generated_ts": 1796458621660,
+  "updated_at": "2026-12-06 08:01",
+  "updated_date": "2026-12-06",
+  "generated_ts": 1796544115205,
   "source_count": 3,
-  "errors": [],
-  "error_count": 0,
+  "errors": [
+    {
+      "topic": "renewable",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=renewable%20energy%20integration%20electricity%20market&filter=from-pub-date%3A2025-06-14 —— HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "error_count": 1,
   "source_status": [
     {
       "id": "openalex",
@@ -19,16 +25,16 @@
       "name": "arXiv",
       "enabled": true,
       "status": "ok",
-      "fetched": 185,
+      "fetched": 184,
       "errors": 0
     },
     {
       "id": "crossref",
       "name": "Crossref",
       "enabled": true,
-      "status": "ok",
-      "fetched": 900,
-      "errors": 0
+      "status": "failed",
+      "fetched": 850,
+      "errors": 1
     },
     {
       "id": "semanticscholar",
@@ -40,9 +46,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-05T08:12:10",
-    "finished": "2026-12-05T08:16:57",
-    "elapsed_sec": 286.5,
+    "started": "2026-12-06T07:57:30",
+    "finished": "2026-12-06T08:01:50",
+    "elapsed_sec": 259.3,
     "topics": 18,
     "source_status": [
       {
@@ -58,16 +64,16 @@
         "name": "arXiv",
         "enabled": true,
         "status": "ok",
-        "fetched": 185,
+        "fetched": 184,
         "errors": 0
       },
       {
         "id": "crossref",
         "name": "Crossref",
         "enabled": true,
-        "status": "ok",
-        "fetched": 900,
-        "errors": 0
+        "status": "failed",
+        "fetched": 850,
+        "errors": 1
       },
       {
         "id": "semanticscholar",
@@ -81,18 +87,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 5028,
+      "looked_up": 4886,
       "title_looked_up": 300,
-      "title_hits": 21,
-      "sources_fetched": 179,
-      "cached": 28345,
+      "title_hits": 4,
+      "sources_fetched": 45,
+      "cached": 28552,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1416.632290889,
-      "updated_at": "2026-12-05 08:16",
-      "with_citations": 28345,
-      "with_tier": 28229,
-      "total": 28770
+      "budget_sec": 1420.19650171,
+      "updated_at": "2026-12-06 08:01",
+      "with_citations": 28552,
+      "with_tier": 28432,
+      "total": 29051
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -100,13 +106,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 386,
-  "oa": 229,
+  "new_today": 281,
+  "oa": 225,
   "metrics": {
     "total": 2000,
-    "with_citations": 1642,
-    "with_tier": 1639,
-    "updated_at": "2026-12-05",
+    "with_citations": 1568,
+    "with_tier": 1560,
+    "updated_at": "2026-12-06",
     "source": "OpenAlex"
   }
 }
