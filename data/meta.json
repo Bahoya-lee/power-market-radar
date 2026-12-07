@@ -1,16 +1,26 @@
 {
-  "updated_at": "2026-12-06 08:01",
-  "updated_date": "2026-12-06",
-  "generated_ts": 1796544115205,
+  "updated_at": "2026-12-07 08:49",
+  "updated_date": "2026-12-07",
+  "generated_ts": 1796633352938,
   "source_count": 3,
   "errors": [
     {
-      "topic": "renewable",
+      "topic": "carbon",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=renewable%20energy%20integration%20electricity%20market&filter=from-pub-date%3A2025-06-14 —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=carbon%20emission%20trading%20electricity%20market&filter=from-pub-date%3A2025-06-15%2Cun —— HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "ancillary",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=frequency%20regulation%20market&filter=from-pub-date%3A2025-06-15%2Cuntil-pub-date%3A2026 —— HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "p2p",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=transactive%20energy&filter=from-pub-date%3A2025-06-15%2Cuntil-pub-date%3A2026-12-07%2Cty —— HTTP Error 429: Too Many Requests"
     }
   ],
-  "error_count": 1,
+  "error_count": 3,
   "source_status": [
     {
       "id": "openalex",
@@ -33,8 +43,8 @@
       "name": "Crossref",
       "enabled": true,
       "status": "failed",
-      "fetched": 850,
-      "errors": 1
+      "fetched": 750,
+      "errors": 3
     },
     {
       "id": "semanticscholar",
@@ -46,9 +56,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-06T07:57:30",
-    "finished": "2026-12-06T08:01:50",
-    "elapsed_sec": 259.3,
+    "started": "2026-12-07T08:44:42",
+    "finished": "2026-12-07T08:49:08",
+    "elapsed_sec": 266.4,
     "topics": 18,
     "source_status": [
       {
@@ -72,8 +82,8 @@
         "name": "Crossref",
         "enabled": true,
         "status": "failed",
-        "fetched": 850,
-        "errors": 1
+        "fetched": 750,
+        "errors": 3
       },
       {
         "id": "semanticscholar",
@@ -87,18 +97,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 4886,
+      "looked_up": 5009,
       "title_looked_up": 300,
-      "title_hits": 4,
-      "sources_fetched": 45,
-      "cached": 28552,
+      "title_hits": 13,
+      "sources_fetched": 82,
+      "cached": 28937,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1420.19650171,
-      "updated_at": "2026-12-06 08:01",
-      "with_citations": 28552,
-      "with_tier": 28432,
-      "total": 29051
+      "budget_sec": 1417.621612328,
+      "updated_at": "2026-12-07 08:49",
+      "with_citations": 28937,
+      "with_tier": 28815,
+      "total": 29349
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -106,13 +116,13 @@
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 281,
-  "oa": 225,
+  "new_today": 298,
+  "oa": 224,
   "metrics": {
     "total": 2000,
-    "with_citations": 1568,
-    "with_tier": 1560,
-    "updated_at": "2026-12-06",
+    "with_citations": 1655,
+    "with_tier": 1644,
+    "updated_at": "2026-12-07",
     "source": "OpenAlex"
   }
 }
