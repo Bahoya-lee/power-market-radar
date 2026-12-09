@@ -1,33 +1,38 @@
 {
-  "updated_at": "2026-12-08 11:10",
-  "updated_date": "2026-12-08",
-  "generated_ts": 1796728216530,
+  "updated_at": "2026-12-09 11:53",
+  "updated_date": "2026-12-09",
+  "generated_ts": 1796817229046,
   "source_count": 3,
   "errors": [
     {
-      "topic": "carbon",
+      "topic": "capacity",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electricity%20and%20carbon%20market%20coupling&filter=from-pub-date%3A2025-06-16%2Cuntil- —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=capacity%20remuneration%20mechanism&filter=from-pub-date%3A2025-06-17%2Cuntil-pub-date%3A —— HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "price_forecast",
+      "topic": "vpp",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electricity%20price%20prediction&filter=from-pub-date%3A2025-06-16%2Cuntil-pub-date%3A202 —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=virtual%20power%20plant&filter=from-pub-date%3A2025-06-17%2Cuntil-pub-date%3A2026-12-09%2 —— HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "ev",
+      "topic": "ai",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electric%20vehicle%20charging%20electricity%20market&filter=from-pub-date%3A2025-06-16%2C —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=machine%20learning%20electricity%20market&filter=from-pub-date%3A2025-06-17%2Cuntil-pub-d —— HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "retail",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electricity%20retailer%20pricing%20strategy&filter=from-pub-date%3A2025-06-17%2Cuntil-pub —— HTTP Error 429: Too Many Requests"
     }
   ],
-  "error_count": 3,
+  "error_count": 4,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
       "status": "ok",
-      "fetched": 625,
+      "fetched": 627,
       "errors": 0
     },
     {
@@ -43,8 +48,8 @@
       "name": "Crossref",
       "enabled": true,
       "status": "failed",
-      "fetched": 750,
-      "errors": 3
+      "fetched": 700,
+      "errors": 4
     },
     {
       "id": "semanticscholar",
@@ -56,9 +61,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-08T11:06:15",
-    "finished": "2026-12-08T11:10:12",
-    "elapsed_sec": 236.5,
+    "started": "2026-12-09T11:49:37",
+    "finished": "2026-12-09T11:53:44",
+    "elapsed_sec": 246.5,
     "topics": 18,
     "source_status": [
       {
@@ -66,7 +71,7 @@
         "name": "OpenAlex",
         "enabled": true,
         "status": "ok",
-        "fetched": 625,
+        "fetched": 627,
         "errors": 0
       },
       {
@@ -82,8 +87,8 @@
         "name": "Crossref",
         "enabled": true,
         "status": "failed",
-        "fetched": 750,
-        "errors": 3
+        "fetched": 700,
+        "errors": 4
       },
       {
         "id": "semanticscholar",
@@ -97,32 +102,34 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 3777,
+      "looked_up": 4171,
       "title_looked_up": 300,
-      "title_hits": 12,
-      "sources_fetched": 24,
-      "cached": 29108,
+      "title_hits": 19,
+      "sources_fetched": 105,
+      "cached": 29655,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1409.093681617,
-      "updated_at": "2026-12-08 11:10",
-      "with_citations": 29108,
-      "with_tier": 28986,
-      "total": 29633
+      "budget_sec": 1413.690002783,
+      "updated_at": "2026-12-09 11:53",
+      "with_citations": 29655,
+      "with_tier": 29531,
+      "total": 29962
     },
     "stopped_early": false,
-    "skipped_sources": [],
+    "skipped_sources": [
+      "crossref"
+    ],
     "budget_minutes": 25.0
   },
   "total": 2000,
   "recent30": 1703,
-  "new_today": 284,
-  "oa": 220,
+  "new_today": 329,
+  "oa": 224,
   "metrics": {
     "total": 2000,
-    "with_citations": 1542,
-    "with_tier": 1529,
-    "updated_at": "2026-12-08",
+    "with_citations": 1760,
+    "with_tier": 1746,
+    "updated_at": "2026-12-09",
     "source": "OpenAlex"
   }
 }
