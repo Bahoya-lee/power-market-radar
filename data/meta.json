@@ -1,44 +1,18 @@
 {
-  "updated_at": "2026-12-11 15:40",
-  "updated_date": "2026-12-11",
-  "generated_ts": 1797003617266,
+  "updated_at": "2026-12-12 15:02",
+  "updated_date": "2026-12-12",
+  "generated_ts": 1797087773252,
   "source_count": 3,
-  "errors": [
-    {
-      "topic": "spot_market",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22electricity%20spot%20market%22%7C%22electricity%20market%20clearing%22% —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "ancillary",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22ancillary%20service%20market%22%7C%22frequency%20regulation%20market%22 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "demand_response",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22demand%20response%20electricity%20market%22%7C%22demand%20side%20manage —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "price_forecast",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22electricity%20price%20forecasting%22%7C%22electricity%20price%20predict —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "capacity",
-      "source": "openalex",
-      "error": "获取失败（重试 2 次）：https://api.openalex.org/works?filter=title_and_abstract.search%3A%22capacity%20market%20electricity%22%7C%22capacity%20remuneration%20mecha —— HTTP Error 429: Too Many Requests"
-    }
-  ],
-  "error_count": 5,
+  "errors": [],
+  "error_count": 0,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
-      "status": "failed",
-      "fetched": 0,
-      "errors": 5
+      "status": "ok",
+      "fetched": 628,
+      "errors": 0
     },
     {
       "id": "arxiv",
@@ -66,18 +40,18 @@
     }
   ],
   "stats": {
-    "started": "2026-12-11T15:32:26",
-    "finished": "2026-12-11T15:40:12",
-    "elapsed_sec": 466.3,
+    "started": "2026-12-12T14:58:29",
+    "finished": "2026-12-12T15:02:49",
+    "elapsed_sec": 259.8,
     "topics": 18,
     "source_status": [
       {
         "id": "openalex",
         "name": "OpenAlex",
         "enabled": true,
-        "status": "failed",
-        "fetched": 0,
-        "errors": 5
+        "status": "ok",
+        "fetched": 628,
+        "errors": 0
       },
       {
         "id": "arxiv",
@@ -107,34 +81,32 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 9542,
+      "looked_up": 5361,
       "title_looked_up": 300,
-      "title_hits": 8,
-      "sources_fetched": 80,
-      "cached": 30316,
+      "title_hits": 34,
+      "sources_fetched": 74,
+      "cached": 30716,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1450.299758755,
-      "updated_at": "2026-12-11 15:40",
-      "with_citations": 30316,
-      "with_tier": 30190,
-      "total": 30719
+      "budget_sec": 1435.284844629,
+      "updated_at": "2026-12-12 15:02",
+      "with_citations": 30716,
+      "with_tier": 30589,
+      "total": 31063
     },
     "stopped_early": false,
-    "skipped_sources": [
-      "openalex"
-    ],
+    "skipped_sources": [],
     "budget_minutes": 25.0
   },
   "total": 2000,
   "recent30": 1702,
-  "new_today": 364,
-  "oa": 219,
+  "new_today": 344,
+  "oa": 224,
   "metrics": {
     "total": 2000,
-    "with_citations": 1663,
-    "with_tier": 1650,
-    "updated_at": "2026-12-11",
+    "with_citations": 1719,
+    "with_tier": 1707,
+    "updated_at": "2026-12-12",
     "source": "OpenAlex"
   }
 }
