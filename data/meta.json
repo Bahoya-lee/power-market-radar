@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-13 13:46",
-  "updated_date": "2026-12-13",
-  "generated_ts": 1797169619995,
+  "updated_at": "2026-12-14 14:45",
+  "updated_date": "2026-12-14",
+  "generated_ts": 1797259530876,
   "source_count": 3,
-  "errors": [],
-  "error_count": 0,
+  "errors": [
+    {
+      "topic": "bidding",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=bidding%20strategy%20electricity%20market&filter=from-pub-date%3A2025-06-22%2Cuntil-pub-d —— HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "error_count": 1,
   "source_status": [
     {
       "id": "openalex",
@@ -26,9 +32,9 @@
       "id": "crossref",
       "name": "Crossref",
       "enabled": true,
-      "status": "ok",
-      "fetched": 900,
-      "errors": 0
+      "status": "failed",
+      "fetched": 850,
+      "errors": 1
     },
     {
       "id": "semanticscholar",
@@ -40,9 +46,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-13T13:42:49",
-    "finished": "2026-12-13T13:46:54",
-    "elapsed_sec": 245.0,
+    "started": "2026-12-14T14:40:30",
+    "finished": "2026-12-14T14:45:26",
+    "elapsed_sec": 296.6,
     "topics": 18,
     "source_status": [
       {
@@ -65,9 +71,9 @@
         "id": "crossref",
         "name": "Crossref",
         "enabled": true,
-        "status": "ok",
-        "fetched": 900,
-        "errors": 0
+        "status": "failed",
+        "fetched": 850,
+        "errors": 1
       },
       {
         "id": "semanticscholar",
@@ -81,18 +87,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 4973,
-      "title_looked_up": 259,
-      "title_hits": 11,
-      "sources_fetched": 77,
-      "cached": 31061,
+      "looked_up": 5196,
+      "title_looked_up": 300,
+      "title_hits": 9,
+      "sources_fetched": 51,
+      "cached": 31282,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1434.602759468,
-      "updated_at": "2026-12-13 13:46",
-      "with_citations": 31061,
-      "with_tier": 30937,
-      "total": 31296
+      "budget_sec": 1418.846131389,
+      "updated_at": "2026-12-14 14:45",
+      "with_citations": 31282,
+      "with_tier": 31162,
+      "total": 31653
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -100,13 +106,13 @@
   },
   "total": 2000,
   "recent30": 1702,
-  "new_today": 233,
-  "oa": 223,
+  "new_today": 357,
+  "oa": 224,
   "metrics": {
     "total": 2000,
-    "with_citations": 1833,
-    "with_tier": 1822,
-    "updated_at": "2026-12-13",
+    "with_citations": 1697,
+    "with_tier": 1689,
+    "updated_at": "2026-12-14",
     "source": "OpenAlex"
   }
 }
