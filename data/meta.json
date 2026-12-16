@@ -1,17 +1,28 @@
 {
-  "updated_at": "2026-12-15 19:47",
-  "updated_date": "2026-12-15",
-  "generated_ts": 1797364068691,
+  "updated_at": "2026-12-16 11:56",
+  "updated_date": "2026-12-16",
+  "generated_ts": 1797422170506,
   "source_count": 3,
-  "errors": [],
-  "error_count": 0,
+  "errors": [
+    {
+      "topic": "ancillary",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=ancillary%20service%20market&filter=from-pub-date%3A2025-06-24%2Cuntil-pub-date%3A2026-12 —— HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "bidding",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=bidding%20strategy%20electricity%20market&filter=from-pub-date%3A2025-06-24%2Cuntil-pub-d —— HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "error_count": 2,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
       "status": "ok",
-      "fetched": 628,
+      "fetched": 629,
       "errors": 0
     },
     {
@@ -19,16 +30,16 @@
       "name": "arXiv",
       "enabled": true,
       "status": "ok",
-      "fetched": 184,
+      "fetched": 100,
       "errors": 0
     },
     {
       "id": "crossref",
       "name": "Crossref",
       "enabled": true,
-      "status": "ok",
-      "fetched": 900,
-      "errors": 0
+      "status": "failed",
+      "fetched": 800,
+      "errors": 2
     },
     {
       "id": "semanticscholar",
@@ -40,9 +51,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-15T19:44:06",
-    "finished": "2026-12-15T19:47:44",
-    "elapsed_sec": 217.7,
+    "started": "2026-12-16T11:50:56",
+    "finished": "2026-12-16T11:56:05",
+    "elapsed_sec": 308.8,
     "topics": 18,
     "source_status": [
       {
@@ -50,7 +61,7 @@
         "name": "OpenAlex",
         "enabled": true,
         "status": "ok",
-        "fetched": 628,
+        "fetched": 629,
         "errors": 0
       },
       {
@@ -58,16 +69,16 @@
         "name": "arXiv",
         "enabled": true,
         "status": "ok",
-        "fetched": 184,
+        "fetched": 100,
         "errors": 0
       },
       {
         "id": "crossref",
         "name": "Crossref",
         "enabled": true,
-        "status": "ok",
-        "fetched": 900,
-        "errors": 0
+        "status": "failed",
+        "fetched": 800,
+        "errors": 2
       },
       {
         "id": "semanticscholar",
@@ -81,18 +92,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 3985,
+      "looked_up": 4595,
       "title_looked_up": 300,
-      "title_hits": 16,
-      "sources_fetched": 92,
-      "cached": 31653,
+      "title_hits": 7,
+      "sources_fetched": 91,
+      "cached": 31992,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1435.487758684,
-      "updated_at": "2026-12-15 19:47",
-      "with_citations": 31653,
-      "with_tier": 31532,
-      "total": 32010
+      "budget_sec": 1406.413312783,
+      "updated_at": "2026-12-16 11:56",
+      "with_citations": 31992,
+      "with_tier": 31869,
+      "total": 32392
     },
     "stopped_early": false,
     "skipped_sources": [],
@@ -100,13 +111,13 @@
   },
   "total": 2000,
   "recent30": 1702,
-  "new_today": 357,
+  "new_today": 382,
   "oa": 223,
   "metrics": {
     "total": 2000,
-    "with_citations": 1711,
-    "with_tier": 1705,
-    "updated_at": "2026-12-15",
+    "with_citations": 1668,
+    "with_tier": 1658,
+    "updated_at": "2026-12-16",
     "source": "OpenAlex"
   }
 }
