@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22 06:58",
-  "updated_date": "2026-12-22",
-  "generated_ts": 1797922687596,
+  "updated_at": "2026-12-23 06:27",
+  "updated_date": "2026-12-23",
+  "generated_ts": 1798007232566,
   "source_count": 3,
   "errors": [
     {
       "topic": "ancillary",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=ancillary%20service%20market&filter=from-pub-date%3A2025-06-30%2Cuntil-pub-date%3A2026-12 —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=ancillary%20service%20market&filter=from-pub-date%3A2025-07-01%2Cuntil-pub-date%3A2026-12 —— HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "demand_response",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=demand%20response%20electricity%20market&filter=from-pub-date%3A2025-06-30%2Cuntil-pub-da —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=demand%20response%20electricity%20market&filter=from-pub-date%3A2025-07-01%2Cuntil-pub-da —— HTTP Error 429: Too Many Requests"
     }
   ],
   "error_count": 2,
@@ -30,7 +30,7 @@
       "name": "arXiv",
       "enabled": true,
       "status": "ok",
-      "fetched": 184,
+      "fetched": 103,
       "errors": 0
     },
     {
@@ -51,9 +51,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-22T06:54:25",
-    "finished": "2026-12-22T06:58:03",
-    "elapsed_sec": 217.4,
+    "started": "2026-12-23T06:22:46",
+    "finished": "2026-12-23T06:27:07",
+    "elapsed_sec": 261.1,
     "topics": 18,
     "source_status": [
       {
@@ -69,7 +69,7 @@
         "name": "arXiv",
         "enabled": true,
         "status": "ok",
-        "fetched": 184,
+        "fetched": 103,
         "errors": 0
       },
       {
@@ -92,18 +92,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 4060,
-      "title_looked_up": 259,
-      "title_hits": 10,
-      "sources_fetched": 41,
-      "cached": 33840,
+      "looked_up": 4531,
+      "title_looked_up": 196,
+      "title_hits": 3,
+      "sources_fetched": 32,
+      "cached": 33992,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1433.359660441,
-      "updated_at": "2026-12-22 06:58",
-      "with_citations": 33840,
-      "with_tier": 33708,
-      "total": 34079
+      "budget_sec": 1414.488974338,
+      "updated_at": "2026-12-23 06:27",
+      "with_citations": 33992,
+      "with_tier": 33860,
+      "total": 34176
     },
     "stopped_early": false,
     "skipped_sources": [
@@ -113,13 +113,13 @@
   },
   "total": 2000,
   "recent30": 1699,
-  "new_today": 78,
-  "oa": 227,
+  "new_today": 97,
+  "oa": 234,
   "metrics": {
     "total": 2000,
-    "with_citations": 1831,
-    "with_tier": 1822,
-    "updated_at": "2026-12-22",
+    "with_citations": 1886,
+    "with_tier": 1876,
+    "updated_at": "2026-12-23",
     "source": "OpenAlex"
   }
 }
