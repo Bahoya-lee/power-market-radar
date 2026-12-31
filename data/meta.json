@@ -1,53 +1,43 @@
 {
-  "updated_at": "2026-12-30 07:02",
-  "updated_date": "2026-12-30",
-  "generated_ts": 1798614155120,
+  "updated_at": "2026-12-31 07:03",
+  "updated_date": "2026-12-31",
+  "generated_ts": 1798700626805,
   "source_count": 3,
   "errors": [
     {
       "topic": "ancillary",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=ancillary%20service%20market&filter=from-pub-date%3A2025-07-08%2Cuntil-pub-date%3A2026-12 —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=ancillary%20service%20market&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A2026-12 —— HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "spot_market",
+      "topic": "vpp",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electricity%20market%20clearing&filter=from-pub-date%3A2025-07-08%2Cuntil-pub-date%3A2026 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "renewable",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=variable%20renewable%20energy%20market%20design&filter=from-pub-date%3A2025-07-08%2Cuntil —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "p2p",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=transactive%20energy&filter=from-pub-date%3A2025-07-08%2Cuntil-pub-date%3A2026-12-30%2Cty —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=virtual%20power%20plant&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A2026-12-31%2 —— HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "storage",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=energy%20storage%20electricity%20market%20participation&filter=from-pub-date%3A2025-07-08 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "retail",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=electricity%20retail%20market&filter=from-pub-date%3A2025-07-08%2Cuntil-pub-date%3A2026-1 —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=energy%20storage%20electricity%20market%20participation&filter=from-pub-date%3A2025-07-09 —— HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "ai",
       "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=deep%20learning%20power%20market&filter=from-pub-date%3A2025-07-08%2Cuntil-pub-date%3A202 —— HTTP Error 429: Too Many Requests"
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=deep%20learning%20power%20market&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A202 —— HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "integrated",
+      "source": "crossref",
+      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=multi-energy%20market%20coupling&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A202 —— HTTP Error 429: Too Many Requests"
     }
   ],
-  "error_count": 7,
+  "error_count": 5,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
       "status": "ok",
-      "fetched": 625,
+      "fetched": 626,
       "errors": 0
     },
     {
@@ -63,8 +53,8 @@
       "name": "Crossref",
       "enabled": true,
       "status": "failed",
-      "fetched": 498,
-      "errors": 7
+      "fetched": 650,
+      "errors": 5
     },
     {
       "id": "semanticscholar",
@@ -76,9 +66,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-30T06:57:49",
-    "finished": "2026-12-30T07:02:29",
-    "elapsed_sec": 280.3,
+    "started": "2026-12-31T07:01:09",
+    "finished": "2026-12-31T07:03:40",
+    "elapsed_sec": 151.1,
     "topics": 18,
     "source_status": [
       {
@@ -86,7 +76,7 @@
         "name": "OpenAlex",
         "enabled": true,
         "status": "ok",
-        "fetched": 625,
+        "fetched": 626,
         "errors": 0
       },
       {
@@ -102,8 +92,8 @@
         "name": "Crossref",
         "enabled": true,
         "status": "failed",
-        "fetched": 498,
-        "errors": 7
+        "fetched": 650,
+        "errors": 5
       },
       {
         "id": "semanticscholar",
@@ -117,18 +107,18 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 4908,
-      "title_looked_up": 260,
-      "title_hits": 3,
-      "sources_fetched": 74,
-      "cached": 35335,
+      "looked_up": 1105,
+      "title_looked_up": 233,
+      "title_hits": 23,
+      "sources_fetched": 91,
+      "cached": 35666,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1396.670436189,
-      "updated_at": "2026-12-30 07:02",
-      "with_citations": 35335,
-      "with_tier": 35197,
-      "total": 35584
+      "budget_sec": 1409.497255379,
+      "updated_at": "2026-12-31 07:03",
+      "with_citations": 35666,
+      "with_tier": 35522,
+      "total": 35891
     },
     "stopped_early": false,
     "skipped_sources": [
@@ -138,13 +128,13 @@
   },
   "total": 2000,
   "recent30": 1696,
-  "new_today": 222,
-  "oa": 234,
+  "new_today": 307,
+  "oa": 236,
   "metrics": {
     "total": 2000,
-    "with_citations": 1823,
-    "with_tier": 1809,
-    "updated_at": "2026-12-30",
+    "with_citations": 1847,
+    "with_tier": 1828,
+    "updated_at": "2026-12-31",
     "source": "OpenAlex"
   }
 }
