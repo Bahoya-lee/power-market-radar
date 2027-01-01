@@ -1,43 +1,17 @@
 {
-  "updated_at": "2026-12-31 07:03",
-  "updated_date": "2026-12-31",
-  "generated_ts": 1798700626805,
+  "updated_at": "2027-01-01 07:32",
+  "updated_date": "2027-01-01",
+  "generated_ts": 1798788755696,
   "source_count": 3,
-  "errors": [
-    {
-      "topic": "ancillary",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=ancillary%20service%20market&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A2026-12 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "vpp",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=virtual%20power%20plant&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A2026-12-31%2 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "storage",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=energy%20storage%20electricity%20market%20participation&filter=from-pub-date%3A2025-07-09 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "ai",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=deep%20learning%20power%20market&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A202 —— HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "integrated",
-      "source": "crossref",
-      "error": "获取失败（重试 2 次）：https://api.crossref.org/works?query.bibliographic=multi-energy%20market%20coupling&filter=from-pub-date%3A2025-07-09%2Cuntil-pub-date%3A202 —— HTTP Error 429: Too Many Requests"
-    }
-  ],
-  "error_count": 5,
+  "errors": [],
+  "error_count": 0,
   "source_status": [
     {
       "id": "openalex",
       "name": "OpenAlex",
       "enabled": true,
       "status": "ok",
-      "fetched": 626,
+      "fetched": 620,
       "errors": 0
     },
     {
@@ -52,9 +26,9 @@
       "id": "crossref",
       "name": "Crossref",
       "enabled": true,
-      "status": "failed",
-      "fetched": 650,
-      "errors": 5
+      "status": "ok",
+      "fetched": 900,
+      "errors": 0
     },
     {
       "id": "semanticscholar",
@@ -66,9 +40,9 @@
     }
   ],
   "stats": {
-    "started": "2026-12-31T07:01:09",
-    "finished": "2026-12-31T07:03:40",
-    "elapsed_sec": 151.1,
+    "started": "2027-01-01T07:25:49",
+    "finished": "2027-01-01T07:32:30",
+    "elapsed_sec": 401.7,
     "topics": 18,
     "source_status": [
       {
@@ -76,7 +50,7 @@
         "name": "OpenAlex",
         "enabled": true,
         "status": "ok",
-        "fetched": 626,
+        "fetched": 620,
         "errors": 0
       },
       {
@@ -91,9 +65,9 @@
         "id": "crossref",
         "name": "Crossref",
         "enabled": true,
-        "status": "failed",
-        "fetched": 650,
-        "errors": 5
+        "status": "ok",
+        "fetched": 900,
+        "errors": 0
       },
       {
         "id": "semanticscholar",
@@ -107,34 +81,32 @@
     "metrics": {
       "enabled": true,
       "network": true,
-      "looked_up": 1105,
-      "title_looked_up": 233,
-      "title_hits": 23,
-      "sources_fetched": 91,
-      "cached": 35666,
+      "looked_up": 10503,
+      "title_looked_up": 160,
+      "title_hits": 3,
+      "sources_fetched": 146,
+      "cached": 36169,
       "errors": 0,
       "timed_out": false,
-      "budget_sec": 1409.497255379,
-      "updated_at": "2026-12-31 07:03",
-      "with_citations": 35666,
-      "with_tier": 35522,
-      "total": 35891
+      "budget_sec": 1434.671584576,
+      "updated_at": "2027-01-01 07:32",
+      "with_citations": 36169,
+      "with_tier": 36024,
+      "total": 36317
     },
     "stopped_early": false,
-    "skipped_sources": [
-      "crossref"
-    ],
+    "skipped_sources": [],
     "budget_minutes": 25.0
   },
   "total": 2000,
-  "recent30": 1696,
-  "new_today": 307,
-  "oa": 236,
+  "recent30": 1671,
+  "new_today": 426,
+  "oa": 244,
   "metrics": {
     "total": 2000,
-    "with_citations": 1847,
-    "with_tier": 1828,
-    "updated_at": "2026-12-31",
+    "with_citations": 1925,
+    "with_tier": 1908,
+    "updated_at": "2027-01-01",
     "source": "OpenAlex"
   }
 }
